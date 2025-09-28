@@ -1,0 +1,7 @@
+get bash
+guey +user interface				
+upload sample files from my computer to git hub using git bashopen gitbash
+gitbash is a command center to speak to the cpu 
+open git hub enter pwd to see folders on cpu 
+enter documents to see yellow documents on cpu 
+thand pres ls which let me see the folders inside the folders
